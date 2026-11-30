@@ -8,7 +8,7 @@
 #          Enki Gautier, Marcia da Silva Anjos, Jarl Andreas Anmarkrud,
 #          João Bráullio de Luna Sales, Quentin Mauvisseau, Hugo de Boer,
 #          Jonathan Stuart Ready
-# Contact: Fabricio dos Anjos Santa Rosa (fabriciodosanjos14@gmail.com)
+# Contact: Jonathan Stuart Ready (jonathan.ready@gmail.com)
 #
 # Script:  03_functional_richness_FRic.R
 # Purpose: Functional richness (FRic, incidence-based) per stream-campaign unit

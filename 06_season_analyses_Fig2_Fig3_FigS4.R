@@ -8,7 +8,7 @@
 #          Enki Gautier, Marcia da Silva Anjos, Jarl Andreas Anmarkrud,
 #          João Bráullio de Luna Sales, Quentin Mauvisseau, Hugo de Boer,
 #          Jonathan Stuart Ready
-# Contact: Fabricio dos Anjos Santa Rosa (fabriciodosanjos14@gmail.com)
+# Contact: Jonathan Stuart Ready (jonathan.ready@gmail.com)
 #
 # Script:  06_season_analyses_Fig2_Fig3_FigS4.R
 # Purpose: Analyses within and between hydrological seasons (dry: August

@@ -8,7 +8,7 @@
 #          Enki Gautier, Marcia da Silva Anjos, Jarl Andreas Anmarkrud,
 #          João Bráullio de Luna Sales, Quentin Mauvisseau, Hugo de Boer,
 #          Jonathan Stuart Ready
-# Contact: Fabricio dos Anjos Santa Rosa (fabriciodosanjos14@gmail.com)
+# Contact: Jonathan Stuart Ready (jonathan.ready@gmail.com)
 #
 # Script:  05_complementarity_FigS1_S2_S3.R
 # Purpose: Exclusive contribution of each method per stream-campaign unit

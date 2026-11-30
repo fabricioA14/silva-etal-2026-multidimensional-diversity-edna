@@ -8,7 +8,7 @@
 #          Enki Gautier, Marcia da Silva Anjos, Jarl Andreas Anmarkrud,
 #          João Bráullio de Luna Sales, Quentin Mauvisseau, Hugo de Boer,
 #          Jonathan Stuart Ready
-# Contact: Fabricio dos Anjos Santa Rosa (fabriciodosanjos14@gmail.com)
+# Contact: Jonathan Stuart Ready (jonathan.ready@gmail.com)
 #
 # Script:  02_phylogenetic_diversity_PD.R
 # Purpose: Faith's PD per stream-campaign unit and sampling category

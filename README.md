@@ -14,7 +14,7 @@
 
 <sup>&#42;</sup>Joint first authors
 
-Corresponding author: Fabricio dos Anjos Santa Rosa (fabriciodosanjos14@gmail.com)
+Corresponding author: Jonathan Stuart Ready (jonathan.ready@gmail.com)
 
 ## Study
 
