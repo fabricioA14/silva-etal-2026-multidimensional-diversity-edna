@@ -2,7 +2,7 @@
 # Rethinking stream fish assessments: environmental DNA broadens the
 # multidimensional diversity of assemblages in Eastern Amazonia
 #
-# Authors: Fabricio dos Anjos Santa Rosa, Derlan José Ferreira Silva,
+# Authors: Derlan José Ferreira Silva and Fabricio dos Anjos Santa Rosa (joint first authors),
 #          Cintia Oliveira Carvalho, Silvia Britto Barreto,
 #          Silvana Melo Sviggum, Anna Karolina Oliveira de Queiroz,
 #          Enki Gautier, Marcia da Silva Anjos, Jarl Andreas Anmarkrud,

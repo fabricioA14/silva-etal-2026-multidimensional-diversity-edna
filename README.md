@@ -2,7 +2,7 @@
 
 # Rethinking stream fish assessments: environmental DNA broadens the multidimensional diversity of assemblages in Eastern Amazonia
 
-**Fabricio dos Anjos Santa Rosa**<sup>1,2&#42;</sup>, **Derlan José Ferreira Silva**<sup>1&#42;</sup>, Cintia Oliveira Carvalho<sup>1,3</sup>, Silvia Britto Barreto<sup>2</sup>, Silvana Melo Sviggum<sup>4</sup>, Anna Karolina Oliveira de Queiroz<sup>1,2</sup>, Enki Gautier<sup>1</sup>, Marcia da Silva Anjos<sup>1</sup>, Jarl Andreas Anmarkrud<sup>5</sup>, João Bráullio de Luna Sales<sup>1</sup>, Quentin Mauvisseau<sup>5</sup>, Hugo de Boer<sup>5</sup>, Jonathan Stuart Ready<sup>1</sup>
+**Derlan José Ferreira Silva**<sup>1&#42;</sup>, **Fabricio dos Anjos Santa Rosa**<sup>1,2&#42;</sup>, Cintia Oliveira Carvalho<sup>1,3</sup>, Silvia Britto Barreto<sup>2</sup>, Silvana Melo Sviggum<sup>4</sup>, Anna Karolina Oliveira de Queiroz<sup>1,2</sup>, Enki Gautier<sup>1</sup>, Marcia da Silva Anjos<sup>1</sup>, Jarl Andreas Anmarkrud<sup>5</sup>, João Bráullio de Luna Sales<sup>1</sup>, Quentin Mauvisseau<sup>5</sup>, Hugo de Boer<sup>5</sup>, Jonathan Stuart Ready<sup>1</sup>
 
 </div>
 
@@ -12,7 +12,7 @@
 <sup>4</sup>Oslo University Hospital, Oslo, Norway<br>
 <sup>5</sup>Natural History Museum of Oslo, University of Oslo, Norway
 
-<sup>&#42;</sup>Joint first authors
+<sup>&#42;</sup>Joint first authors: Derlan José Ferreira Silva and Fabricio dos Anjos Santa Rosa contributed equally and share first authorship
 
 Corresponding author: Jonathan Stuart Ready (jonathan.ready@gmail.com)
 
@@ -86,7 +86,7 @@ not part of this repository (see Data availability).
 ```
 MIT License
 
-Copyright (c) 2026 Rosa et al.
+Copyright (c) 2026 Silva et al.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -107,7 +107,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-"Rosa et al." refers to all authors listed above.
+"Silva et al." refers to all authors listed above.
 
 ## Citation
 
