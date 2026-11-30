@@ -34,6 +34,9 @@ samples per stream) in four campaigns: August 2022 and August 2023 (dry season),
 | `04_indices_per_unit.R` | Step 4. Richness, PD and FRic standardized by the regional pool. |
 | `05_complementarity_FigS1_S2_S3.R` | Step 5. Exclusive contribution of each method; Figures S1–S3. |
 | `06_season_analyses_Fig2_Fig3_FigS4.R` | Step 6. Analyses within and between seasons; Figures 2, 3 and S4; Table S3. |
+| `07_identity_threshold_sensitivity.R` | Step 7. Sensitivity of the results to the minimum identity to the reference database (92–99%); Figure S5 and Table S4. |
+| `08_tip_allocation_sensitivity.R` | Step 8. Sensitivity of the phylogenetic results to the tips assigned to taxa absent from the phylogeny (999 randomizations); Table S5. |
+| `sensitivity_functions.R` | Functions shared by steps 7 and 8 (sourced by both scripts). |
 
 The eDNA occurrences (82 taxa) come from the read processing and curation pipeline in
 [rosa-etal-2026-edna-vs-traditional-amazon-streams](https://github.com/fabricioA14/rosa-etal-2026-edna-vs-traditional-amazon-streams).
@@ -58,6 +61,8 @@ Rscript 03_functional_richness_FRic.R raw
 Rscript 04_indices_per_unit.R
 Rscript 05_complementarity_FigS1_S2_S3.R
 Rscript 06_season_analyses_Fig2_Fig3_FigS4.R
+Rscript 07_identity_threshold_sensitivity.R
+Rscript 08_tip_allocation_sensitivity.R
 ```
 
 Outputs are written to `phylogeny/`, `functional/raw/` and `integrated/`. Section (G) of Table S3 (sensitivity analysis with
@@ -71,7 +76,7 @@ openxlsx and readxl. Null models use a fixed seed, so the statistics reported in
 
 The dataset is not included in this repository and will be made available upon acceptance of the associated article:
 raw sequencing data on Zenodo (https://doi.org/10.5281/zenodo.20977161; under embargo until acceptance) and processed
-data (occurrences, read counts, curation decisions and Tables S1–S3) as Appendix S1 of the article (`SuppInfo_S1.xlsx`).
+data (occurrences, read counts, curation decisions and Tables S1–S5) as Appendix S1 of the article (`SuppInfo_S1.xlsx`).
 
 ## License
 
