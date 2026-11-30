@@ -14,7 +14,7 @@
 
 <sup>&#42;</sup>Joint first authors: Derlan José Ferreira Silva and Fabricio dos Anjos Santa Rosa contributed equally and share first authorship
 
-Corresponding author: Jonathan Stuart Ready (jonathan.ready@gmail.com)
+Corresponding author: Jonathan Stuart Ready (jonready@ufpa.br; jonathan.ready@gmail.com)
 
 ## Study
 

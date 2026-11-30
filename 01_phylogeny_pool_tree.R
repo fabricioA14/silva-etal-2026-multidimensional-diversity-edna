@@ -8,7 +8,7 @@
 #          Enki Gautier, Marcia da Silva Anjos, Jarl Andreas Anmarkrud,
 #          João Bráullio de Luna Sales, Quentin Mauvisseau, Hugo de Boer,
 #          Jonathan Stuart Ready
-# Contact: Jonathan Stuart Ready (jonathan.ready@gmail.com)
+# Contact: Jonathan Stuart Ready (jonready@ufpa.br; jonathan.ready@gmail.com)
 #
 # Script:  01_phylogeny_pool_tree.R
 # Purpose: Phylogenetic diversity of the regional species pool (119 taxa):
